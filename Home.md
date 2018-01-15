@@ -11,6 +11,8 @@ El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un resta
 * Sensores de ultrasonido
 * Chip Onion Omega 2+
 * Microcontrolador STM32
+* Puente H L298N
+* Estructura del robot y baterías
 
 
 
