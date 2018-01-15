@@ -1,5 +1,7 @@
 # ROBOT MESERO
 
+foto
+
 ## INTRODUCCIÓN
 parla
 
@@ -13,6 +15,8 @@ El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un resta
 * Microcontrolador STM32
 * Puente H L298N
 * Estructura del robot y baterías
+
+### PUENTE H L298N
 
 
 
