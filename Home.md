@@ -29,7 +29,10 @@ Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicad
 En caso de encontrar un obstáculo, el sensor envía un bit 0 al microcontrolador y cuando no se encuentra ningún obstáculo en el camino, se envía un bit 1, indicando que el robot puede continuar con su trayectoria.
 
 ### Teclado matricial 4X4
-![puente h](i2celectronica.com/530-large_default/teclado-matricial-4x4.jpg)
+![puente h](https://www.luisllamas.es/wp-content/uploads/2016/10/arduino-teclado-matricial-funcionamiento.png)
+
+El teclado matricial se utiliza con el fin de determinar el número de mesa a la que debe ir el robot a entregar el pedido, por lo que se planteó un espacio con una distribución de 8 mesas a las cuales debe ir el vehículo. 
+El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del teclado mientras que los pines 5,6,7 y 8 representan las 4 columnas,
 
 
 
