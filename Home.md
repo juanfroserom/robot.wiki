@@ -32,7 +32,7 @@ En caso de encontrar un obstáculo, el sensor envía un bit 0 al microcontrolado
 ![puente h](https://www.luisllamas.es/wp-content/uploads/2016/10/arduino-teclado-matricial-funcionamiento.png)
 
 El teclado matricial se utiliza con el fin de determinar el número de mesa a la que debe ir el robot a entregar el pedido, por lo que se planteó un espacio con una distribución de 8 mesas a las cuales debe ir el vehículo. 
-El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del teclado mientras que los pines 5,6,7 y 8 representan las 4 columnas,
+El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del teclado mientras que los pines 5,6,7 y 8 representan las 4 columnas. Teniendo en cuenta que solo se necesitan los números del 1 al 8, no se usan la fila 4 y la columna 4, por lo que los pines 4 y 8 del teclado no se utilizan
 
 
 
