@@ -10,17 +10,23 @@ El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un resta
 
 ## COMPONENTES Y FUNCIONAMIENTO
 * Motores DC
-* Sensores de ultrasonido
+* Sensores B-D80NK
 * Chip Onion Omega 2+
 * Microcontrolador STM32
 * Puente H L298N
 * Estructura del robot y baterías
+* Teclado matricial 4X4
 
-### PUENTE H L298N
+### Puente H L298N
 ![puente h](https://i.ebayimg.com/images/g/jQwAAOSwYudXGQab/s-l300.jpg)
 
 El puente H se alimenta con una batería de 9 voltios y tiene como entrada la señal PWM para cada motor. A él se conectan dos motores DC que giran de acuerdo a la velocidad establecida por la señal de PWM.
 
+### Sensor B-D80NK
+![puente h](https://i.pinimg.com/236x/f5/44/d7/f544d779650ba00f757b0da6741ee6bf.jpg)
+
+Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, un tornillo que permite ajustar el rango de detección de 3 a 80 cm. Para el xxxbot se ajustó la distancia de detección en XX cm. 
+En caso de encontrar un obstáculo, el sensor envía un bit 0 al microcontrolador y cuando no se encuentra ningún obstáculo en el camino, se envía un bit 1, indicando que el robot puede continuar con su trayectoria.
 
 
 
