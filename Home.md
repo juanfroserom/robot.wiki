@@ -17,6 +17,10 @@ El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un resta
 * Estructura del robot y baterías
 
 ### PUENTE H L298N
+![puente h](https://i.ebayimg.com/images/g/jQwAAOSwYudXGQab/s-l300.jpg)
+
+El puente H se alimenta con una batería de 9 voltios y tiene como entrada la señal PWM para cada motor. A él se conectan dos motores DC que giran de acuerdo a la velocidad establecida por la señal de PWM.
+
 
 
 
