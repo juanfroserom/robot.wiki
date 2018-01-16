@@ -21,7 +21,7 @@ El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un resta
 ### Puente H L298N
 ![puente h](https://i.ebayimg.com/images/g/jQwAAOSwYudXGQab/s-l300.jpg)
 
-El puente H se alimenta con una batería de 9 voltios y tiene como entrada la señal PWM para cada motor. A él se conectan dos motores DC que giran de acuerdo a la velocidad establecida por la señal de PWM.
+El puente H se alimenta con una batería de 9 voltios y tiene como entrada la señal PWM para cada motor. A él se conectan dos motores DC que giran de acuerdo a la velocidad establecida por la señal de PWM, esto a partir de la variación del ciclo útil de la señal PWM. 
 
 ### Sensor B-D80NK
 ![puente h](https://i.pinimg.com/236x/f5/44/d7/f544d779650ba00f757b0da6741ee6bf.jpg)
@@ -38,9 +38,9 @@ El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del t
 
 
 
-Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguiente figura, donde se tiene un eje X y un eje Y, y el robot iniciará su recorrido en la posición (0,0) moviéndose solo en la dirección de X y Y para llegar a la mesa indicada.
+Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguiente figura, donde se tiene un eje X y un eje Y. El robot iniciará su recorrido en la posición (0,0) moviéndose en la dirección de X y Y para llegar a la mesa indicada. Al llegar a la mesa de destino, retornará a la posición inicial donde se le indicará la nueva mesa a la cual debe llevar un pedido.
 
-![FIGURA](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26940981_10155541985401032_910752330_n.png?oh=ecc2369ca2f74a456cd4b6a67d317ad1&oe=5A5FB619)
+![FIGURA](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26857332_10155541997856032_766488502_n.png?oh=da835e6453f694c2aeb7ac3f864c5d59&oe=5A5F7B3D)
 
 
 
