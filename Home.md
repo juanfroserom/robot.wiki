@@ -9,6 +9,7 @@ parla
 El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un restaurante con el fin de agilizar y optimizar el proceso. El robot es capaz de evitar los obstáculos que se presenten en la ruta establecida hasta determinada mesa de modo que la entrega del pedido se realice de forma ágil y eficiente.
 
 ## COMPONENTES Y FUNCIONAMIENTO
+
 * Motores DC
 * Sensores B-D80NK
 * Chip Onion Omega 2+
@@ -32,7 +33,18 @@ En caso de encontrar un obstáculo, el sensor envía un bit 0 al microcontrolado
 ![puente h](https://www.luisllamas.es/wp-content/uploads/2016/10/arduino-teclado-matricial-funcionamiento.png)
 
 El teclado matricial se utiliza con el fin de determinar el número de mesa a la que debe ir el robot a entregar el pedido, por lo que se planteó un espacio con una distribución de 8 mesas a las cuales debe ir el vehículo. 
-El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del teclado mientras que los pines 5,6,7 y 8 representan las 4 columnas. Teniendo en cuenta que solo se necesitan los números del 1 al 8, no se usan la fila 4 y la columna 4, por lo que los pines 4 y 8 del teclado no se utilizan
+El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del teclado mientras que los pines 5,6,7 y 8 representan las 4 columnas. Teniendo en cuenta que solo se necesitan los números del 1 al 8, no se usan la fila 4 y la columna 4, por lo que los pines 4 y 8 del teclado no se utilizan.
+
+
+
+
+Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguiente figura, donde se tiene un eje X y un eje Y, y el robot iniciará su recorrido en la posición (0,0) moviéndose solo en la dirección de X y Y para llegar a la mesa indicada.
+
+![FIGURA](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26940981_10155541985401032_910752330_n.png?oh=ecc2369ca2f74a456cd4b6a67d317ad1&oe=5A5FB619)
+
+
+
+
 
 
 
