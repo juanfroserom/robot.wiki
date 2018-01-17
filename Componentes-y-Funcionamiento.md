@@ -45,6 +45,8 @@ En caso de encontrar un obstáculo el robot lo rodeará y continuará su recorri
 
 ![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=1dd25ddac79869c20fb79158b0d2aeb2&oe=5A609465)
 
+![puente h](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/27043418_10155544846901032_1333676649_n.png?oh=cb623e89d0c78e8cda6aa4934cea4352&oe=5A618020)
+
 
 
 
