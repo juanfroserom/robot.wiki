@@ -1,6 +1,6 @@
 # ROBOT MESERO
 
-![FIGURA](blob:https://web.whatsapp.com/b41af734-d6e1-4687-989f-ab9d9951b451)
+![FIGURA](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/26940385_10155544445436032_106792341_n.png?oh=fe63d6342c4540f5c7a33c84d9b7666f&oe=5A60B626)
 
 ## DESCRIPCIÓN
 El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un restaurante con el fin de agilizar y optimizar el proceso. El robot es capaz de evitar los obstáculos que se presenten en la ruta establecida hasta determinada mesa de modo que la entrega del pedido se realice de forma ágil y eficiente.
