@@ -2,15 +2,12 @@
 
 foto
 
-## INTRODUCCIÓN
-parla
-
 ## DESCRIPCIÓN
 El xxxbot es un vehículo diseñado para entregar los pedidos dentro de un restaurante con el fin de agilizar y optimizar el proceso. El robot es capaz de evitar los obstáculos que se presenten en la ruta establecida hasta determinada mesa de modo que la entrega del pedido se realice de forma ágil y eficiente.
 
-Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguiente figura, donde se tiene un eje X y un eje Y. El robot iniciará su recorrido en la posición (0,0) moviéndose en la dirección de X y Y para llegar a la mesa indicada. Al llegar a la mesa de destino, retornará a la posición inicial donde se le indicará la nueva mesa a la cual debe llevar un pedido.
+Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguiente figura, donde se tiene un eje X y un eje Y. El robot iniciará su recorrido en la posición (0,0) moviéndose en la dirección de X y Y para llegar a la mesa indicada. Al llegar a la mesa de destino, retornará a la posición inicial donde se le indicará la nueva mesa a la cual debe llevar un pedido. La distancia entre las mesas como se indica en la figura es de 59 cm.
 
-![FIGURA](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26857332_10155541997856032_766488502_n.png?oh=da835e6453f694c2aeb7ac3f864c5d59&oe=5A5F7B3D)
+![FIGURA](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/26943467_10155544438496032_1069098378_n.png?oh=4cda8eeddbf61ca8caa9be518517e83d&oe=5A60FB99)
 
 
 
