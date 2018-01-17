@@ -14,7 +14,7 @@
 El puente H se alimenta con una batería de 9 voltios y tiene como entrada la señal PWM para cada motor. A él se conectan dos motores DC que giran de acuerdo a la velocidad establecida por la señal de PWM y tienen un sentido de giro definido a su vez por el mismo PWM. EL puente H cuenta con una salida lógica de voltaje de 5V, a través de la cual se alimenta el microcontrolador STM32.
 
 ### Motorreductor 
-![Motorreductor](https://ae01.alicdn.com/kf/HTB16bvDSFXXXXaQXXXXq6xXFXXX7/TT-Motor-Smart-Car-Robot-Gear-Motor-for-Arduino-Free-Shipping-Wholesale-for-Arduino-Motor-Smart.jpg_640x640.jpg)
+![Motorreductor](https://images-eu.ssl-images-amazon.com/images/I/412quYts+SL._AC_US218_.jpg)
 
 Este motorreductor posee un voltaje de operación entre 3V y 12V, su velocidad varía dependiendo el estado de carga de la batería de alimentación del puente H y del ciclo útil del PWM recibido desde el microcontrolador, los motores se detienen cuando se encuentra un obstáculo o cuando el vehículo llega a su destino final, en caso de encontrar un obstáculo el PWM de uno de los motores aumenta para lograr hacer un giro de 90° y poder seguir moviéndose en línea recta, ya sea en dirección de X o Y.
 
