@@ -1,4 +1,6 @@
 # WAITER-BOT
+> Juan Fernando Rosero,
+> Jerson Andrés Mejía
 
 ![FIGURA](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/26940385_10155544445436032_106792341_n.png?oh=fe63d6342c4540f5c7a33c84d9b7666f&oe=5A60B626)
 
