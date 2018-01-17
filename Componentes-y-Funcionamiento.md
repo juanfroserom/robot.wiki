@@ -27,3 +27,9 @@ El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del t
 
 Para leer la tecla que se presiona en el teclado se realiza un ciclo en el cual se asigna un estado bajo "0" a todos los pines del teclado. Posteriormente se asigna un estado alto "1" al primer pin de las filas (Pin 1) y se leen los pines de las columnas (5,6 y 7), de modo que el pin que tenga un estado alto mostrará la columna en la que se encuentra la tecla presionada, de modo que sabiendo la fila y la columna se conocerá el número presionado en el teclado. Este ciclo se repite para cada una de las filas para poder abarcar todo el teclado.
 
+## Funcionamiento
+
+Se cuenta con una variable (Table) que representa internamente el número de la mesa a la cual debe dirigirse el robot, de modo que cuando el usuario oprime un número en el teclado matricial el robot conoce la posición final en X (PosFx) y la posición final en Y (PosFy) a donde debe dirigirse. 
+El robot empieza su recorrido en el punto (0,0) y se mueve inicialmente a lo largo del eje X, hasta que llegue a la posición final en X o hasta que encuentre un obstáculo.
+
+
