@@ -16,7 +16,7 @@ El puente H se alimenta con una batería de 9 voltios y tiene como entrada la se
 ### Sensor B-D80NK
 ![puente h](https://i.pinimg.com/236x/f5/44/d7/f544d779650ba00f757b0da6741ee6bf.jpg)
 
-Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, un tornillo que permite ajustar el rango de detección de 3 a 80 cm. Para el xxxbot se ajustó la distancia de detección en XX cm con un ángulo de detección de 15 grados.
+Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, un tornillo que permite ajustar el rango de detección de 3 a 80 cm. Para el xxxbot se ajustó la distancia de detección en 17 cm con un ángulo de detección de 15 grados.
 En caso de encontrar un obstáculo, el sensor envía un bit 0 al microcontrolador y cuando no se encuentra ningún obstáculo en el camino, se envía un bit 1, indicando que el robot puede continuar con su trayectoria.
 
 ### Teclado matricial 4X4
@@ -30,6 +30,12 @@ Para leer la tecla que se presiona en el teclado se realiza un ciclo en el cual 
 ## Funcionamiento
 
 Se cuenta con una variable (Table) que representa internamente el número de la mesa a la cual debe dirigirse el robot, de modo que cuando el usuario oprime un número en el teclado matricial el robot conoce la posición final en X (PosFx) y la posición final en Y (PosFy) a donde debe dirigirse. 
-El robot empieza su recorrido en el punto (0,0) y se mueve inicialmente a lo largo del eje X, hasta que llegue a la posición final en X o hasta que encuentre un obstáculo.
+El robot empieza su recorrido en el punto (0,0) y se mueve inicialmente a lo largo del eje X, hasta que llegue a la posición final en X o hasta que encuentre un obstáculo. 
+En caso de llegar a la posición final en X, el robot realizará un giro de 90 grados a la izquierda y en caso de que no encuentre obstáculos avanzará hasta la posición final. 
+En caso de encontrar un obstáculo el robot lo rodeará y continuará su recorrido en la dirección en la que se encontraba antes del obstáculo. En el siguiente diagrama de flujo se muestra la lógica con la que se mueve el robot donde PosCy y PosCx representan la posición del robot en los ejes X y Y.
+
+![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=1dd25ddac79869c20fb79158b0d2aeb2&oe=5A609465)
+
+
 
 
