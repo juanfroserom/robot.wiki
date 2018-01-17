@@ -31,7 +31,10 @@ Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicad
 El teclado matricial se utiliza con el fin de determinar el número de mesa a la que debe ir el robot a entregar el pedido, por lo que se planteó un espacio con una distribución de 8 mesas a las cuales debe ir el vehículo. 
 El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del teclado mientras que los pines 5,6,7 y 8 representan las 4 columnas. Teniendo en cuenta que solo se necesitan los números del 1 al 8, no se usan la fila 4 y la columna 4, por lo que los pines 4 y 8 del teclado no se utilizan.
 
-Para leer la tecla que se presiona en el teclado se realiza un ciclo en el cual se asigna un estado bajo "0" a todos los pines del teclado. Posteriormente se asigna un estado alto "1" al primer pin de las filas (Pin 1) y se leen los pines de las columnas (5,6 y 7), de modo que el pin que tenga un estado alto mostrará la columna en la que se encuentra la tecla presionada, de modo que sabiendo la fila y la columna se conocerá el número presionado en el teclado. Este ciclo se repite para cada una de las filas para poder abarcar todo el teclado.
+Para leer la tecla que se presiona en el teclado se realiza un ciclo en el cual se asigna un estado bajo "0" a todos los pines del teclado. Posteriormente se asigna un estado alto "1" al primer pin de las filas (Pin 1) y se leen los pines de las columnas (5,6 y 7), de modo que el pin que tenga un estado alto mostrará la columna en la que se encuentra la tecla presionada, de modo que sabiendo la fila y la columna se conocerá el número presionado en el teclado. Este ciclo se repite para cada una de las filas para poder abarcar todo el teclado. 
+En el siguiente diagrama se puede observar el proceso realizado para leer el número presionado por el usuario.
+
+![puente h](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/26913865_10155544515951032_1509219035_n.png?oh=9cf9de0fae217d3ed9bd78dadc10d3f4&oe=5A61D8A4)
 
 ## Funcionamiento
 
