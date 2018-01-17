@@ -16,7 +16,7 @@ El puente H se alimenta con una batería de 9 voltios y tiene como entrada la se
 ### Sensor B-D80NK
 ![puente h](https://i.pinimg.com/236x/f5/44/d7/f544d779650ba00f757b0da6741ee6bf.jpg)
 
-Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, un tornillo que permite ajustar el rango de detección de 3 a 80 cm. Para el xxxbot se ajustó la distancia de detección en 17 cm con un ángulo de detección de 15 grados.
+Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, ademas permite ajustar el rango de detección de 3 a 80 cm. Para el xxxbot se ajustó la distancia de detección en 17 cm con un ángulo de detección de 15 grados.
 En caso de encontrar un obstáculo, el sensor envía un bit 0 al microcontrolador y cuando no se encuentra ningún obstáculo en el camino, se envía un bit 1, indicando que el robot puede continuar con su trayectoria.
 
 ### Teclado matricial 4X4
