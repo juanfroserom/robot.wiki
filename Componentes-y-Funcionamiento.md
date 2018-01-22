@@ -34,7 +34,7 @@ El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del t
 Para leer la tecla que se presiona en el teclado se realiza un ciclo en el cual se asigna un estado bajo "0" a todos los pines del teclado. Posteriormente se asigna un estado alto "1" al primer pin de las filas (Pin 1) y se leen los pines de las columnas (5,6 y 7), de modo que el pin que tenga un estado alto mostrará la columna en la que se encuentra la tecla presionada, de modo que sabiendo la fila y la columna se conocerá el número presionado en el teclado. Este ciclo se repite para cada una de las filas para poder abarcar todo el teclado. 
 En el siguiente diagrama se puede observar el proceso realizado para leer el número presionado por el usuario.
 
-![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/27043418_10155544846901032_1333676649_n.png?oh=6f97a36fa7ec321267d42a00315dc135&oe=5A676EE0)
+![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26913865_10155544515951032_1509219035_n.png?oh=c840b2d7cbc04b3860d1b07027f137f3&oe=5A687024)
 
 ## Funcionamiento
 
@@ -43,9 +43,9 @@ El robot empieza su recorrido en el punto (0,0) y se mueve inicialmente a lo lar
 En caso de llegar a la posición final en X, el robot realizará un giro de 90 grados a la izquierda y en caso de que no encuentre obstáculos avanzará hasta la posición final. 
 En caso de encontrar un obstáculo el robot lo rodeará y continuará su recorrido en la dirección en la que se encontraba antes del obstáculo. En el siguiente diagrama de flujo se muestra la lógica con la que se mueve el robot donde PosCy y PosCx representan la posición del robot en los ejes X y Y.
 
-![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=1dd25ddac79869c20fb79158b0d2aeb2&oe=5A609465)
+![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/27043418_10155544846901032_1333676649_n.png?oh=6f97a36fa7ec321267d42a00315dc135&oe=5A676EE0)
 
-![puente h](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/27043418_10155544846901032_1333676649_n.png?oh=cb623e89d0c78e8cda6aa4934cea4352&oe=5A618020)
+![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=c40fd1d7e95a727de4eff95fab708b1f&oe=5A672BE5)
 
 
 
