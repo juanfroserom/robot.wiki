@@ -2,7 +2,7 @@
 > Juan Fernando Rosero,
 > Jerson Andrés Mejía
 
-![FIGURA](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/26940385_10155544445436032_106792341_n.png?oh=fe63d6342c4540f5c7a33c84d9b7666f&oe=5A60B626)
+![FIGURA](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26940385_10155544445436032_106792341_n.png?oh=82b5cc83b0fbc7767c15be7fd0b99dd2&oe=5A674DA6)
 
 ## DESCRIPCIÓN
 El Waiter-Bot es un vehículo diseñado para entregar los pedidos dentro de un restaurante con el fin de agilizar y optimizar el proceso. El robot es capaz de evitar los obstáculos que se presenten en la ruta establecida hasta determinada mesa de modo que la entrega del pedido se realice de forma ágil y eficiente.
