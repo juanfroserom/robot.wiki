@@ -34,7 +34,7 @@ El teclado cuenta con 8 pines, los pines 1,2,3 y 4 representan las 4 filas del t
 Para leer la tecla que se presiona en el teclado se realiza un ciclo en el cual se asigna un estado bajo "0" a todos los pines del teclado. Posteriormente se asigna un estado alto "1" al primer pin de las filas (Pin 1) y se leen los pines de las columnas (5,6 y 7), de modo que el pin que tenga un estado alto mostrará la columna en la que se encuentra la tecla presionada, de modo que sabiendo la fila y la columna se conocerá el número presionado en el teclado. Este ciclo se repite para cada una de las filas para poder abarcar todo el teclado. 
 En el siguiente diagrama se puede observar el proceso realizado para leer el número presionado por el usuario.
 
-![puente h](https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/26913865_10155544515951032_1509219035_n.png?oh=9cf9de0fae217d3ed9bd78dadc10d3f4&oe=5A61D8A4)
+![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/27043418_10155544846901032_1333676649_n.png?oh=6f97a36fa7ec321267d42a00315dc135&oe=5A676EE0)
 
 ## Funcionamiento
 
