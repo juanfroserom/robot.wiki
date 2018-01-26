@@ -17,7 +17,7 @@ Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguie
 
 El usuario podrá indicar las coordenadas en X y Y de destino mediante una aplicación web, desarrollada utilizando PHP, de modo que la Onion Omega 2+ entregue al STM32 la posición a la cual debe llegar el vehículo de acuerdo a los datos ingresados por el usuario. A continuación se muestra la interfaz de la aplicación donde se ingresarán las coordenadas.
 
-![FIGURA](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26942779_10155557525026032_428509122_n.png?oh=51602a66fcaa4d2821102247bf4a7cbb&oe=5A6874A2)
+![interfaz](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26942779_10155557525026032_428509122_n.png?oh=be2f990ba376c56106d7811d70b9e639&oe=5A6DBAA2)
 
 
 
