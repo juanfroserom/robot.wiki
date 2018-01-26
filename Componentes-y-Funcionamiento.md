@@ -22,7 +22,7 @@ Este motorreductor posee un voltaje de operación entre 3V y 12V, su velocidad v
 ### Sensor B-D80NK
 ![puente h](https://i.pinimg.com/236x/f5/44/d7/f544d779650ba00f757b0da6741ee6bf.jpg)
 
-Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, El sensor opera en un rango de 3 a 80 cm, Para el xxxbot se ajustó la distancia de detección en 17 cm con un ángulo de detección de 15 grados. Este sensor sólo cuenta con 3 pines, 2 para alimentación y el restante corresponde a un estado lógico, el cual se encuentra en estado alto cuando no se encuentra ningún obstáculo en el camino, y en estado bajo cuando encuentra algún obstáculo.
+Se cuenta con dos sensores B-D80NK encargados de detectar los obstáculos ubicados en la trayectoria del robot. Cuenta con un emisor y un receptor infrarrojo, el sensor opera en un rango de 3 a 80 cm. Para el Waiter-bot se ajustó la distancia de detección en 17 cm con un ángulo de detección de 15 grados. Este sensor sólo cuenta con 3 pines, 2 para alimentación y el restante corresponde a un estado lógico, el cual se encuentra en estado alto cuando no se encuentra ningún obstáculo en el camino, y en estado bajo cuando encuentra algún obstáculo.
 
 ## Funcionamiento
 
