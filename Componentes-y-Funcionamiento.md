@@ -35,7 +35,7 @@ La página en la cual el usuario ingresa las coordenadas de destino del robot se
 
 ![diagrama](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=3e4ddd57463886c31f36c143004acd65&oe=5A6C71E5)
 
-![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26941220_10155544845651032_707796067_n.png?oh=f451e1bb95dbe477dbf2d74889ba60a0&oe=5A6CE462)
+
 
 
 
