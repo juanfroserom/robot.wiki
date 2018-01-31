@@ -33,9 +33,9 @@ En caso de encontrar un obstáculo el robot lo rodeará y continuará su recorri
 
 La página en la cual el usuario ingresa las coordenadas de destino del robot se realizó utilizando PHP. Los datos son leidos mediante Python para posteriormente enviarse desde la Onion Omega 2+ hasta el Stm32 de modo que el Waiter-Bot se mueve hacia las coordenadas estipuladas, esquivando los obstáculos que se encuentren en el camino.
 
-![puente h](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/27294392_10155569480751032_839776947_n.png?oh=4133e268eb3a9ca8fd58fe82d9b1f7d6&oe=5A6E5F8F)
+![puente h](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/27294392_10155569480751032_839776947_n.png?oh=d900e26a32621946f74cc6e0b18be4ff&oe=5A74F70F)
 
-![diagrama](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=3e4ddd57463886c31f36c143004acd65&oe=5A6C71E5)
+![diagrama](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/26856901_10155544197736032_522832832_n.png?oh=e36168e6dde198e6a57f58f485547dbc&oe=5A73B225)
 
 
 
