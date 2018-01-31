@@ -13,7 +13,7 @@ Para el desarrollo e implementación del robot se utilizó una tarjeta Onion Ome
 
 Se cuenta con una distribución de 8 mesas ubicadas como se muestra en la siguiente figura, donde se tiene un eje X y un eje Y. El robot iniciará su recorrido en la posición (0,0) moviéndose en la dirección de X y Y para llegar a la mesa indicada. Al llegar a la mesa de destino, retornará a la posición inicial donde se le indicará la nueva mesa a la cual debe llevar un pedido. La distancia entre las mesas como se indica en la figura es de 59 cm. El espacio tendrá unas dimesiones de 8 unidades en X por 8 unidades en Y.
 
-![mesas](https://scontent.fbog2-2.fna.fbcdn.net/v/t34.0-12/26943467_10155544438496032_1069098378_n.png?oh=e25c9096d171273c73d15bd9a46363a6&oe=5A6CD919)
+![mesas](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/26943467_10155544438496032_1069098378_n.png?oh=a1fda05abe1a844b89b26c3b8bab1986&oe=5A741959)
 
 El usuario podrá indicar las coordenadas en X y Y de destino mediante una aplicación web, desarrollada utilizando PHP, de modo que la Onion Omega 2+ entregue al STM32 la posición a la cual debe llegar el vehículo de acuerdo a los datos ingresados por el usuario. A continuación se muestra la interfaz de la aplicación donde se ingresarán las coordenadas.
 
